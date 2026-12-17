@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-6BUx+SAYbQZndCqH6AUWfMCpuyCcP5xiszhJ3nDgaRI=' 'sha256-Qfd4rc1kq1qjngqELpIXq4FZ4yILHETx7E/5ssTy4DU='; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<title>Wata</title>
+<meta name="robots" content="noindex">
+<meta name="apple-itunes-app" content="app-id=6826999730">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0e12" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap"><a class="brand" href="/"><img src="/assets/app-icon.png" width="40" height="40" alt="">Wata</a></div></header>
+<main id="main" class="page"><div class="wrap">
+<div class="nf" lang="en">
+  <h1>The 7-day challenge</h1>
+  <p class="lede">Meet your own goal on 5 of 7 days and win a medal and the cobalt glass, free. In Wata, open Collection › Milestones and tap Start the challenge.</p>
+  <p class="store"><a href="https://apps.apple.com/us/app/id6826999730" data-store><picture><source srcset="/assets/badges/en-dark.svg" media="(prefers-color-scheme: dark)"><img src="/assets/badges/en.svg" width="120" height="40" alt="Download on the App Store"></picture></a></p>
+  <p><a href="/">About Wata</a></p>
+</div><div class="nf" lang="zh-Hant" hidden>
+  <h1>七天挑戰</h1>
+  <p class="lede">七天裡有五天喝到自己的目標，就能拿到獎牌和鈷藍玻璃杯，不用付費。在 Wata 打開收藏 › 里程碑，按「開始挑戰」。</p>
+  <p class="store"><a href="https://apps.apple.com/tw/app/id6826999730" data-store><picture><source srcset="/assets/badges/zh-Hant-dark.svg" media="(prefers-color-scheme: dark)"><img src="/assets/badges/zh-Hant.svg" width="109" height="40" alt="在 App Store 下載"></picture></a></p>
+  <p><a href="/zh-Hant/">認識 Wata</a></p>
+</div><div class="nf" lang="ja" hidden>
+  <h1>7日チャレンジ</h1>
+  <p class="lede">7日間のうち5日、自分の目標まで飲めたら、メダルとコバルトガラスがもらえます。無料です。Wata でコレクション › マイルストーンを開き、「チャレンジを始める」をタップ。</p>
+  <p class="store"><a href="https://apps.apple.com/jp/app/id6826999730" data-store><picture><source srcset="/assets/badges/ja-dark.svg" media="(prefers-color-scheme: dark)"><img src="/assets/badges/ja.svg" width="109" height="40" alt="App Store からダウンロード"></picture></a></p>
+  <p><a href="/ja/">Wata について</a></p>
+</div><div class="nf" lang="ko" hidden>
+  <h1>7일 챌린지</h1>
+  <p class="lede">7일 중 5일 동안 내 목표만큼 마시면 메달과 코발트 유리컵을 무료로 받아요. Wata에서 컬렉션 › 마일스톤을 열고 &#x27;챌린지 시작&#x27;을 누르세요.</p>
+  <p class="store"><a href="https://apps.apple.com/kr/app/id6826999730" data-store><picture><source srcset="/assets/badges/ko-dark.svg" media="(prefers-color-scheme: dark)"><img src="/assets/badges/ko.svg" width="130" height="40" alt="App Store에서 다운로드하기"></picture></a></p>
+  <p><a href="/ko/">Wata 알아보기</a></p>
+</div><div class="nf" lang="es" hidden>
+  <h1>Reto de 7 días</h1>
+  <p class="lede">Cumple tu propia meta 5 de 7 días y gana una medalla y el vidrio cobalto, gratis. En Wata, abre Colección › Hitos y toca Empezar el reto.</p>
+  <p class="store"><a href="https://apps.apple.com/mx/app/id6826999730" data-store><picture><source srcset="/assets/badges/es-dark.svg" media="(prefers-color-scheme: dark)"><img src="/assets/badges/es.svg" width="120" height="40" alt="Descárgalo en el App Store"></picture></a></p>
+  <p><a href="/es/">Sobre Wata</a></p>
+</div>
+<p class="fineprint"><a href="/" hreflang="en" lang="en">English</a> <a href="/zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a> <a href="/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/ko/" hreflang="ko" lang="ko">한국어</a> <a href="/es/" hreflang="es" lang="es">Español</a></p>
+</div></main>
+<script>
+(function () {
+  var sticker = location.pathname.indexOf("/t/") === 0;
+  var langs = (navigator.languages || [navigator.language || "en"]).map(function (l) { return l.toLowerCase(); });
+  var pick = "en";
+  for (var i = 0; i < langs.length; i++) {
+    var l = langs[i];
+    if (l.indexOf("zh") === 0) { pick = "zh-Hant"; break; }
+    if (l.indexOf("ja") === 0) { pick = "ja"; break; }
+    if (l.indexOf("ko") === 0) { pick = "ko"; break; }
+    if (l.indexOf("es") === 0) { pick = "es"; break; }
+    if (l.indexOf("en") === 0) { break; }
+  }
+  document.documentElement.lang = pick;
+  document.querySelectorAll(".nf").forEach(function (block) {
+    block.hidden = block.getAttribute("lang") !== pick;
+  });
+})();
+</script>
+<script>
+(function () {
+  var sold = " ae af ag ai al am ao ar au az ba bb bf bh bj bm bn bo br bs bt bw by bz ca cd cg ch ci cl cm cn co cr cv dm do dz ec eg fj fm ga gb gd ge gh gm gt gw gy hk hn id il in iq is jm jo jp ke kg kh kn kr kw ky kz la lb lc lk lr ly ma md me mg mk ml mm mn mo mr ms mu mv mw mx my mz na ne ng ni no np nr nz om pa pe pg ph pk pw py qa rs ru rw sa sb sc sg sl sn sr st sv sz tc td th tj tm tn to tr tt tw tz ua ug us uy uz ve vg vn vu ye za zm zw ";
+  var byLanguage = { en: "us", zh: "tw", ja: "jp", ko: "kr", es: "mx" };
+  var tag = ((navigator.languages && navigator.languages[0]) || navigator.language || "").toLowerCase().split("-");
+  var country = tag.slice(1).filter(function (part) { return part.length === 2; })[0];
+  var store = country && sold.indexOf(" " + country + " ") >= 0 ? country : byLanguage[tag[0]];
+  if (!store) return;
+  document.querySelectorAll("a[data-store]").forEach(function (link) {
+    link.href = "https://apps.apple.com/" + store + "/app/id6826999730";
+  });
+})();
+</script>
+</body>
+</html>

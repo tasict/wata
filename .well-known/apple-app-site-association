@@ -4,7 +4,8 @@
       {
         "appIDs": ["55RDET4W7X.cc.ctsite.wata"],
         "components": [
-          { "/": "/t/*", "comment": "NFC stickers paired in Wata" }
+          { "/": "/t/*", "comment": "NFC stickers paired in Wata" },
+          { "/": "/challenge", "comment": "The seven-day challenge, from the App Store in-app event" }
         ]
       }
     ]
